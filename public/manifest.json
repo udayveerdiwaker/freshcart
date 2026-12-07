@@ -1,0 +1,24 @@
+{
+  "short_name": "FreshCart",
+  "name": "FreshCart - Effortless Health Grocery",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=192&q=80",
+      "type": "image/jpeg",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=512&q=80",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#006e2f",
+  "theme_color": "#006e2f",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Effortless Health Grocery app for fresh organic produce and seamless delivery."
+}

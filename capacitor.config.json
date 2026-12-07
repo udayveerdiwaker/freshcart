@@ -1,0 +1,6 @@
+{
+  "appId": "com.freshcart.grocery",
+  "appName": "FreshCart Grocery",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

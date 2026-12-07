@@ -1,0 +1,6 @@
+{
+  "name": "FreshCart Grocery",
+  "description": "Mobile grocery app with fresh organic produce, quick cart, and Android mobile setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
